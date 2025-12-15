@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web4U - HTML</title>
+    <meta name="description" content="HTML Tags examples and definitions. Ejemplos y definiciones de etiquetas HTML.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>HTML Examples</h1>
+    </header>
+
+    <nav>
+        <a href="index.html" title="Back to Home">Home</a>
+        <a href="html.html" class="active" title="You are currently on HTML page">HTML</a>
+        <a href="css.html" title="Learn CSS">CSS</a>
+        <a href="svg.html" title="Learn SVG">SVG</a>
+    </nav>
+
+    <div class="container">
+        <div style="text-align: right; margin-bottom: 10px;">
+            <a href="docs/html-content.pdf" target="_blank" title="Download content as PDF">
+                <strong>Download PDF Version</strong> (PDF Document)
+            </a>
+        </div>
+
+        <div class="toc">
+            <h3>Table of Contents / Índice</h3>
+            <ul>
+                <li><a href="#tag-p" title="Go to Paragraph tag">1. Paragraph Tag</a></li>
+                <li><a href="#tag-a" title="Go to Anchor tag">2. Anchor Tag</a></li>
+                <li><a href="#tag-img" title="Go to Image tag">3. Image Tag</a></li>
+                <li><a href="#tag-ul" title="Go to List tag">4. Unordered List</a></li>
+                <li><a href="#tag-table" title="Go to Table tag">5. Table</a></li>
+            </ul>
+        </div>
+
+        <section id="tag-p">
+            <h3>1. The &lt;p&gt; Tag</h3>
+            <p><strong>Use case:</strong> Used to define a block of text as a paragraph. / Usado para definir un párrafo.</p>
+            <pre><code>&lt;p&gt;This is a paragraph of text in HTML.&lt;/p&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/html-result1.png" alt="Browser showing a paragraph">
+            </div>
+            <p><a href="https://www.w3.org/wiki/HTML/Elements/p" target="_blank" title="W3C Reference for P tag">Read more at W3C </a></p>
+        </section>
+
+        <section id="tag-a">
+            <h3>2. The &lt;a&gt; Tag</h3>
+            <p><strong>Use case:</strong> Used to create hyperlinks to other pages. / Usado para crear enlaces.</p>
+            <pre><code>&lt;a href="https://www.google.com"&gt;Go to Google&lt;/a&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/html-result2.png" alt="Browser showing a link">
+            </div>
+            <p><a href="https://www.w3.org/TR/html401/struct/links.html" target="_blank" title="W3C Reference for A tag">Read more at W3C</a></p>
+        </section>
+
+        <section id="tag-img">
+            <h3>3. The &lt;img&gt; Tag</h3>
+            <p><strong>Use case:</strong> Embeds an image in the document. / Inserta una imagen.</p>
+            <pre><code>&lt;img src="logo.png" alt="My Logo" width="100"&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/html-result3.png" alt="Browser showing an image">
+            </div>
+            <p><a href="https://www.w3.org/TR/html401/struct/objects.html#h-13.2" target="_blank" title="W3C Reference for Img tag">Read more at W3C</a></p>
+        </section>
+
+        <section id="tag-ul">
+            <h3>4. The &lt;ul&gt; Tag</h3>
+            <p><strong>Use case:</strong> Creates a bulleted list. / Crea una lista con viñetas.</p>
+            <pre><code>&lt;ul&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/html-result4.png" alt="Browser showing a list">
+            </div>
+            <p><a href="https://www.w3.org/wiki/HTML/Elements/ul" target="_blank" title="W3C Reference for UL tag">Read more at W3C</a></p>
+        </section>
+
+        <section id="tag-table">
+            <h3>5. The &lt;table&gt; Tag</h3>
+            <p><strong>Use case:</strong> Defines an HTML table. / Define una tabla.</p>
+            <pre><code>&lt;table border="1"&gt;
+  &lt;tr&gt;&lt;td&gt;Cell A&lt;/td&gt;&lt;td&gt;Cell B&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/html-result5.png" alt="Browser showing a table">
+            </div>
+            <p><a href="https://www.w3.org/TR/html401/struct/tables.html" target="_blank" title="W3C Reference for Table tag">Read more at W3C</a></p>
+        </section>
+
+    </div>
+</body>
+</html>

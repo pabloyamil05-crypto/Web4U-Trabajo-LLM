@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web4U - SVG</title>
+    <meta name="description" content="SVG Elements examples. Ejemplos de elementos SVG.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>SVG Examples</h1>
+    </header>
+
+    <nav>
+        <a href="index.html" title="Back to Home">Home</a>
+        <a href="html.html" title="Learn HTML">HTML</a>
+        <a href="css.html" title="Learn CSS">CSS</a>
+        <a href="svg.html" class="active" title="You are currently on SVG page">SVG</a>
+    </nav>
+
+    <div class="container">
+        <div style="text-align: right; margin-bottom: 10px;">
+            <a href="docs/svg-content.pdf" target="_blank" title="Download content as PDF">
+                <strong>Download PDF Version</strong> (PDF Document)
+            </a>
+        </div>
+
+        <div class="toc">
+            <h3>Table of Contents / Índice</h3>
+            <ul>
+                <li><a href="#svg-rect" title="Jump to Rectangle">1. Rect</a></li>
+                <li><a href="#svg-circle" title="Jump to Circle">2. Circle</a></li>
+                <li><a href="#svg-line" title="Jump to Line">3. Line</a></li>
+                <li><a href="#svg-text" title="Jump to Text">4. Text</a></li>
+                <li><a href="#svg-poly" title="Jump to Polygon">5. Polygon</a></li>
+            </ul>
+        </div>
+
+        <section id="svg-rect">
+            <h3>1. Tag: &lt;rect&gt;</h3>
+            <p><strong>Use case:</strong> Draws a rectangle. / Dibuja un rectángulo.</p>
+            <pre><code>&lt;svg width="100" height="100"&gt;
+  &lt;rect width="50" height="50" style="fill:blue;" /&gt;
+&lt;/svg&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/svg-result1.png" alt="Blue SVG rectangle">
+            </div>
+            <p><a href="https://www.w3.org/TR/SVG/shapes.html#RectElement" target="_blank" title="W3C SVG Rect">W3C Info</a></p>
+        </section>
+
+        <section id="svg-circle">
+            <h3>2. Tag: &lt;circle&gt;</h3>
+            <p><strong>Use case:</strong> Draws a circle. / Dibuja un círculo.</p>
+            <pre><code>&lt;svg height="100" width="100"&gt;
+  &lt;circle cx="50" cy="50" r="40" fill="red" /&gt;
+&lt;/svg&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/svg-result2.png" alt="Red SVG circle">
+            </div>
+            <p><a href="https://www.w3.org/TR/SVG/shapes.html#CircleElement" target="_blank" title="W3C SVG Circle">W3C Info</a></p>
+        </section>
+
+        <section id="svg-line">
+            <h3>3. Tag: &lt;line&gt;</h3>
+            <p><strong>Use case:</strong> Draws a straight line. / Dibuja una línea recta.</p>
+            <pre><code>&lt;svg height="100" width="100"&gt;
+  &lt;line x1="0" y1="0" x2="100" y2="100" stroke="black" /&gt;
+&lt;/svg&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/svg-result3.png" alt="Black SVG line">
+            </div>
+            <p><a href="https://www.w3.org/TR/SVG/shapes.html#LineElement" target="_blank" title="W3C SVG Line">W3C Info</a></p>
+        </section>
+
+        <section id="svg-text">
+            <h3>4. Tag: &lt;text&gt;</h3>
+            <p><strong>Use case:</strong> Draws text graphics. / Dibuja texto gráfico.</p>
+            <pre><code>&lt;svg height="30" width="200"&gt;
+  &lt;text x="0" y="15" fill="red"&gt;I love SVG!&lt;/text&gt;
+&lt;/svg&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/svg-result4.png" alt="SVG Text example">
+            </div>
+            <p><a href="https://www.w3.org/TR/SVG/text.html#TextElement" target="_blank" title="W3C SVG Text">W3C Info</a></p>
+        </section>
+
+        <section id="svg-poly">
+            <h3>5. Tag: &lt;polygon&gt;</h3>
+            <p><strong>Use case:</strong> Draws a graphic with at least 3 sides. / Dibuja polígonos.</p>
+            <pre><code>&lt;svg height="100" width="100"&gt;
+  &lt;polygon points="50,0 100,100 0,100" fill="green" /&gt;
+&lt;/svg&gt;</code></pre>
+            <div class="browser-result">
+                <p>Browser Result (Image):</p>
+                <img src="images/svg-result5.png" alt="Green SVG triangle">
+            </div>
+            <p><a href="https://www.w3.org/TR/SVG/shapes.html#PolygonElement" target="_blank" title="W3C SVG Polygon">W3C Info</a></p>
+        </section>
+    </div>
+</body>
+</html>
